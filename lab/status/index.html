@@ -101,12 +101,6 @@
           <td class="board__evidence board__evidence--present">+2.3% over 20 days out-of-sample against +0.8% for a control, 856 cases in the S&amp;P 1500 (2026-07-10 article) · concentrated in the last twelve months · forward record builds each weekday · no pre-registration of entry rules yet</td>
           <td class="board__verified">2026-09-26</td>
         </tr>
-        <tr>
-          <td><a class="board__system" href="../ratio-board/">Ratio board</a></td>
-          <td class="board__state">Testing</td>
-          <td class="board__evidence board__evidence--present">81 symbols and ratios, 80 scored · run weekly on the Friday close, published by hand · latest board week ending 2026-10-02 · no pre-registered question yet · scorer not yet under version control, no automated tests</td>
-          <td class="board__verified">2026-09-26</td>
-        </tr>
         <tr class="board__group">
           <td colspan="4">Concept — the question exists. No scope, no method.</td>
         </tr>
@@ -117,12 +111,21 @@
           <td class="board__verified">2026-09-26</td>
         </tr>
         <tr class="board__group">
+          <td colspan="4">Parked — was running and now sits idle. Stays listed, not removed.</td>
+        </tr>
+        <tr>
+          <td><a class="board__system" href="../ratio-board/">Ratio board</a></td>
+          <td class="board__state">Parked</td>
+          <td class="board__evidence board__evidence--present">Parked · last week ending Oct 2 · 81 symbols and ratios, 80 scored · published by hand · no pre-registered question yet · scorer not yet under version control, no automated tests</td>
+          <td class="board__verified">2026-12-08</td>
+        </tr>
+        <tr class="board__group">
           <td colspan="4">Failed — did not survive validation; recorded, not removed</td>
         </tr>
         <tr>
           <td><a class="board__system" href="../article/sctr-scanner/">Momos trajectory ranking as a return predictor</a></td>
           <td class="board__state">Failed</td>
-          <td class="board__evidence board__evidence--present">Pre-registered test: top decile minus bottom decile straddles zero, in-sample and out-of-sample, across every group and horizon (2026-07-10 article). Kept as a screen, not an edge.</td>
+          <td class="board__evidence board__evidence--present"><del datetime="2026-12-08">Pre-registered test:</del> Exploratory test, not pre-registered (correction, 2026-12-08): top decile minus bottom decile straddles zero, in-sample and out-of-sample, across every group and horizon (2026-07-10 article). Kept as a screen, not an edge.</td>
           <td class="board__verified">2026-07-10</td>
         </tr>
       </tbody>
@@ -138,9 +141,17 @@
     <div class="legend__item"><h3 class="legend__term">Validating</h3><p class="legend__def">Results are being checked against the pre-registered question, including for a null result.</p></div>
     <div class="legend__item"><h3 class="legend__term">Candidate</h3><p class="legend__def">Validated. Under evaluation for production use.</p></div>
     <div class="legend__item"><h3 class="legend__term">Graduated</h3><p class="legend__def">Moved to the primary King Nuggets research product.</p></div>
+    <div class="legend__item"><h3 class="legend__term">Parked</h3><p class="legend__def">Was running and now sits idle. Stays listed, not removed.</p></div>
     <div class="legend__item"><h3 class="legend__term">Failed</h3><p class="legend__def">A project that fails validation is recorded as failed, not removed.</p></div>
   </section>
   <p class="mono-note legend__note">Definitions are quoted from LAB_STATUS.md. Stage is carried by the label and the grouping. It is never encoded in colour.</p>
+
+  <section class="method-note" id="changelog" aria-labelledby="changelog-heading">
+    <h2 class="summary__title" id="changelog-heading">Changelog</h2>
+    <ul class="summary__list">
+      <li>2026-12-08: correction to the SCTR Scanner article and this board. The trajectory-ranking test was exploratory, not pre-registered. The original wording stays visible, struck through.</li>
+    </ul>
+  </section>
 
 </main>
 
@@ -151,7 +162,7 @@
       <span class="site-foot__sub">/ Lab</span>
     </div>
     <div class="site-foot__meta">
-      <span>Updated 2026-09-26</span>
+      <span>Updated 2026-12-08</span>
       <a href="https://kingnuggets.com">kingnuggets.com ↗</a>
     </div>
   </div>

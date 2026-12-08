@@ -12,8 +12,9 @@ Every King Nuggets Lab project carries one status. Definitions:
   pre-registered question, including for a null result.
 - **CANDIDATE** — Validated. Under evaluation for production use.
 - **GRADUATED** — Moved to the primary King Nuggets research product.
+- **PARKED** — Was running and now sits idle. Stays listed, not removed.
 
 A project may stop at any stage. A project that fails validation is
 recorded as failed, not removed.
 
-State as of: 2026-08-29
+State as of: 2026-12-08
