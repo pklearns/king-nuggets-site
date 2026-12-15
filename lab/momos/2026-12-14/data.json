@@ -1,0 +1,543 @@
+{
+  "session": "2026-12-14",
+  "generated_at_utc": "2026-12-15T04:00:00Z",
+  "source_commit": "1bdf8e10",
+  "counts": {
+    "SP1500": 1474,
+    "ETF": 3994,
+    "LEVERAGED_ETF": 465
+  },
+  "groups": {
+    "SP1500": [
+      {
+        "symbol": "MRNA",
+        "group": "SP1500",
+        "rank": 100.0,
+        "change_5": 0.0,
+        "change_20": 0.0
+      },
+      {
+        "symbol": "XNCR",
+        "group": "SP1500",
+        "rank": 99.9,
+        "change_5": 0.0,
+        "change_20": 0.0
+      },
+      {
+        "symbol": "QLYS",
+        "group": "SP1500",
+        "rank": 99.9,
+        "change_5": 0.4,
+        "change_20": 7.5
+      },
+      {
+        "symbol": "ANF",
+        "group": "SP1500",
+        "rank": 99.8,
+        "change_5": 0.1,
+        "change_20": 1.1
+      },
+      {
+        "symbol": "GKOS",
+        "group": "SP1500",
+        "rank": 99.7,
+        "change_5": -0.2,
+        "change_20": 0.3
+      },
+      {
+        "symbol": "AZTA",
+        "group": "SP1500",
+        "rank": 99.7,
+        "change_5": 0.1,
+        "change_20": -0.2
+      },
+      {
+        "symbol": "UPBD",
+        "group": "SP1500",
+        "rank": 99.6,
+        "change_5": 0.3,
+        "change_20": 1.0
+      },
+      {
+        "symbol": "BILL",
+        "group": "SP1500",
+        "rank": 99.5,
+        "change_5": 0.7,
+        "change_20": 6.3
+      },
+      {
+        "symbol": "SN",
+        "group": "SP1500",
+        "rank": 99.4,
+        "change_5": -0.4,
+        "change_20": -0.2
+      },
+      {
+        "symbol": "PANW",
+        "group": "SP1500",
+        "rank": 99.4,
+        "change_5": 0.0,
+        "change_20": 35.3
+      },
+      {
+        "symbol": "REGN",
+        "group": "SP1500",
+        "rank": 99.3,
+        "change_5": 0.7,
+        "change_20": 2.9
+      },
+      {
+        "symbol": "BOX",
+        "group": "SP1500",
+        "rank": 99.2,
+        "change_5": 0.1,
+        "change_20": 1.4
+      },
+      {
+        "symbol": "LFST",
+        "group": "SP1500",
+        "rank": 99.2,
+        "change_5": 0.2,
+        "change_20": 0.4
+      },
+      {
+        "symbol": "BIIB",
+        "group": "SP1500",
+        "rank": 99.1,
+        "change_5": 1.1,
+        "change_20": 11.9
+      },
+      {
+        "symbol": "HAE",
+        "group": "SP1500",
+        "rank": 99.0,
+        "change_5": 0.9,
+        "change_20": -0.2
+      },
+      {
+        "symbol": "VCEL",
+        "group": "SP1500",
+        "rank": 99.0,
+        "change_5": 0.1,
+        "change_20": 0.0
+      },
+      {
+        "symbol": "DOCU",
+        "group": "SP1500",
+        "rank": 98.9,
+        "change_5": -0.1,
+        "change_20": 2.1
+      },
+      {
+        "symbol": "EXPO",
+        "group": "SP1500",
+        "rank": 98.8,
+        "change_5": 0.8,
+        "change_20": 2.1
+      },
+      {
+        "symbol": "BAH",
+        "group": "SP1500",
+        "rank": 98.8,
+        "change_5": 1.6,
+        "change_20": 22.9
+      },
+      {
+        "symbol": "PAYC",
+        "group": "SP1500",
+        "rank": 98.7,
+        "change_5": -0.1,
+        "change_20": 1.3
+      },
+      {
+        "symbol": "COTY",
+        "group": "SP1500",
+        "rank": 98.6,
+        "change_5": -1.1,
+        "change_20": -0.7
+      },
+      {
+        "symbol": "OKTA",
+        "group": "SP1500",
+        "rank": 98.6,
+        "change_5": -0.1,
+        "change_20": 0.0
+      },
+      {
+        "symbol": "TRUP",
+        "group": "SP1500",
+        "rank": 98.5,
+        "change_5": 0.1,
+        "change_20": 2.6
+      },
+      {
+        "symbol": "QNST",
+        "group": "SP1500",
+        "rank": 98.4,
+        "change_5": 1.0,
+        "change_20": 1.9
+      },
+      {
+        "symbol": "CHWY",
+        "group": "SP1500",
+        "rank": 98.4,
+        "change_5": 63.0,
+        "change_20": 55.3
+      }
+    ],
+    "ETF": [
+      {
+        "symbol": "MBS",
+        "group": "ETF",
+        "rank": 100.0,
+        "change_5": 0.0,
+        "change_20": 73.4
+      },
+      {
+        "symbol": "AOHY",
+        "group": "ETF",
+        "rank": 100.0,
+        "change_5": 0.0,
+        "change_20": 59.1
+      },
+      {
+        "symbol": "CARY",
+        "group": "ETF",
+        "rank": 99.9,
+        "change_5": 0.0,
+        "change_20": 60.7
+      },
+      {
+        "symbol": "VIXM",
+        "group": "ETF",
+        "rank": 99.9,
+        "change_5": 0.0,
+        "change_20": 87.5
+      },
+      {
+        "symbol": "MRNY",
+        "group": "ETF",
+        "rank": 99.9,
+        "change_5": 0.0,
+        "change_20": -0.1
+      },
+      {
+        "symbol": "BWET",
+        "group": "ETF",
+        "rank": 99.9,
+        "change_5": 0.0,
+        "change_20": -0.1
+      },
+      {
+        "symbol": "BUG",
+        "group": "ETF",
+        "rank": 99.8,
+        "change_5": 0.0,
+        "change_20": 0.3
+      },
+      {
+        "symbol": "WCBR",
+        "group": "ETF",
+        "rank": 99.8,
+        "change_5": 0.0,
+        "change_20": 0.5
+      },
+      {
+        "symbol": "IHAK",
+        "group": "ETF",
+        "rank": 99.8,
+        "change_5": 0.0,
+        "change_20": 1.2
+      },
+      {
+        "symbol": "HACK",
+        "group": "ETF",
+        "rank": 99.8,
+        "change_5": 0.0,
+        "change_20": 1.6
+      },
+      {
+        "symbol": "PSWD",
+        "group": "ETF",
+        "rank": 99.7,
+        "change_5": 0.0,
+        "change_20": 13.4
+      },
+      {
+        "symbol": "BITO",
+        "group": "ETF",
+        "rank": 99.7,
+        "change_5": 0.0,
+        "change_20": 94.8
+      },
+      {
+        "symbol": "SPAM",
+        "group": "ETF",
+        "rank": 99.7,
+        "change_5": 0.0,
+        "change_20": 9.9
+      },
+      {
+        "symbol": "BBH",
+        "group": "ETF",
+        "rank": 99.7,
+        "change_5": 0.1,
+        "change_20": -0.2
+      },
+      {
+        "symbol": "UAE",
+        "group": "ETF",
+        "rank": 99.6,
+        "change_5": 0.0,
+        "change_20": 1.5
+      },
+      {
+        "symbol": "CIBR",
+        "group": "ETF",
+        "rank": 99.6,
+        "change_5": 0.0,
+        "change_20": 9.2
+      },
+      {
+        "symbol": "RBLY",
+        "group": "ETF",
+        "rank": 99.6,
+        "change_5": 0.6,
+        "change_20": 93.2
+      },
+      {
+        "symbol": "IBB",
+        "group": "ETF",
+        "rank": 99.6,
+        "change_5": 0.1,
+        "change_20": 0.4
+      },
+      {
+        "symbol": "FBT",
+        "group": "ETF",
+        "rank": 99.5,
+        "change_5": 0.1,
+        "change_20": 0.3
+      },
+      {
+        "symbol": "IBBQ",
+        "group": "ETF",
+        "rank": 99.5,
+        "change_5": 0.0,
+        "change_20": 0.5
+      },
+      {
+        "symbol": "INDE",
+        "group": "ETF",
+        "rank": 99.5,
+        "change_5": 0.6,
+        "change_20": 1.4
+      },
+      {
+        "symbol": "TMH",
+        "group": "ETF",
+        "rank": 99.5,
+        "change_5": 0.1,
+        "change_20": 0.7
+      },
+      {
+        "symbol": "BMED",
+        "group": "ETF",
+        "rank": 99.4,
+        "change_5": -0.1,
+        "change_20": -0.3
+      },
+      {
+        "symbol": "IDNA",
+        "group": "ETF",
+        "rank": 99.4,
+        "change_5": -0.2,
+        "change_20": -0.3
+      },
+      {
+        "symbol": "WCLD",
+        "group": "ETF",
+        "rank": 99.4,
+        "change_5": -0.1,
+        "change_20": -0.2
+      }
+    ],
+    "LEVERAGED_ETF": [
+      {
+        "symbol": "CIFG",
+        "group": "LEVERAGED_ETF",
+        "rank": 100.0,
+        "change_5": null,
+        "change_20": null
+      },
+      {
+        "symbol": "QID",
+        "group": "LEVERAGED_ETF",
+        "rank": 99.8,
+        "change_5": 0.3,
+        "change_20": 23.7
+      },
+      {
+        "symbol": "MZZ",
+        "group": "LEVERAGED_ETF",
+        "rank": 99.6,
+        "change_5": 0.3,
+        "change_20": 38.8
+      },
+      {
+        "symbol": "MPG",
+        "group": "LEVERAGED_ETF",
+        "rank": 99.3,
+        "change_5": -0.7,
+        "change_20": 82.4
+      },
+      {
+        "symbol": "FLYT",
+        "group": "LEVERAGED_ETF",
+        "rank": 99.1,
+        "change_5": -0.7,
+        "change_20": 67.3
+      },
+      {
+        "symbol": "RGTU",
+        "group": "LEVERAGED_ETF",
+        "rank": 98.9,
+        "change_5": 84.1,
+        "change_20": 94.8
+      },
+      {
+        "symbol": "BITI",
+        "group": "LEVERAGED_ETF",
+        "rank": 98.7,
+        "change_5": -0.4,
+        "change_20": 10.2
+      },
+      {
+        "symbol": "LABX",
+        "group": "LEVERAGED_ETF",
+        "rank": 98.5,
+        "change_5": 86.4,
+        "change_20": 84.1
+      },
+      {
+        "symbol": "SSG",
+        "group": "LEVERAGED_ETF",
+        "rank": 98.3,
+        "change_5": 0.1,
+        "change_20": 14.1
+      },
+      {
+        "symbol": "REW",
+        "group": "LEVERAGED_ETF",
+        "rank": 98.1,
+        "change_5": 0.1,
+        "change_20": 34.1
+      },
+      {
+        "symbol": "SMDD",
+        "group": "LEVERAGED_ETF",
+        "rank": 97.8,
+        "change_5": 1.1,
+        "change_20": 44.2
+      },
+      {
+        "symbol": "DXD",
+        "group": "LEVERAGED_ETF",
+        "rank": 97.6,
+        "change_5": 0.5,
+        "change_20": 42.2
+      },
+      {
+        "symbol": "RWM",
+        "group": "LEVERAGED_ETF",
+        "rank": 97.4,
+        "change_5": 0.1,
+        "change_20": 28.0
+      },
+      {
+        "symbol": "CSEX",
+        "group": "LEVERAGED_ETF",
+        "rank": 97.2,
+        "change_5": 86.4,
+        "change_20": 84.8
+      },
+      {
+        "symbol": "UBT",
+        "group": "LEVERAGED_ETF",
+        "rank": 97.0,
+        "change_5": 0.5,
+        "change_20": 44.3
+      },
+      {
+        "symbol": "DUG",
+        "group": "LEVERAGED_ETF",
+        "rank": 96.8,
+        "change_5": 1.0,
+        "change_20": 54.9
+      },
+      {
+        "symbol": "SBIT",
+        "group": "LEVERAGED_ETF",
+        "rank": 96.5,
+        "change_5": 0.3,
+        "change_20": 6.0
+      },
+      {
+        "symbol": "BTCZ",
+        "group": "LEVERAGED_ETF",
+        "rank": 96.3,
+        "change_5": 0.3,
+        "change_20": 6.9
+      },
+      {
+        "symbol": "OPEX",
+        "group": "LEVERAGED_ETF",
+        "rank": 96.1,
+        "change_5": -0.8,
+        "change_20": 96.1
+      },
+      {
+        "symbol": "COZX",
+        "group": "LEVERAGED_ETF",
+        "rank": 95.9,
+        "change_5": 84.9,
+        "change_20": 80.6
+      },
+      {
+        "symbol": "SMST",
+        "group": "LEVERAGED_ETF",
+        "rank": 95.7,
+        "change_5": 0.8,
+        "change_20": 57.4
+      },
+      {
+        "symbol": "ASTX",
+        "group": "LEVERAGED_ETF",
+        "rank": 95.5,
+        "change_5": -2.9,
+        "change_20": 94.1
+      },
+      {
+        "symbol": "PANG",
+        "group": "LEVERAGED_ETF",
+        "rank": 95.2,
+        "change_5": -2.4,
+        "change_20": 19.3
+      },
+      {
+        "symbol": "MSTZ",
+        "group": "LEVERAGED_ETF",
+        "rank": 95.0,
+        "change_5": 0.5,
+        "change_20": 56.9
+      },
+      {
+        "symbol": "UNX",
+        "group": "LEVERAGED_ETF",
+        "rank": 94.8,
+        "change_5": -0.8,
+        "change_20": -5.2
+      }
+    ]
+  }
+}
